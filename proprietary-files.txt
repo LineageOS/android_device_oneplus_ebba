@@ -22,7 +22,6 @@ odm/firmware/tfa98xx.cnt
 odm/etc/camera/fwk_config.json
 odm/lib64/camera/components/com.qti.node.remosaic.so;MODULE_SUFFIX=_odm
 odm/lib64/libSonyIMX471RmscLibrary.so
-odm/lib64/libormshalclient.so
 vendor/etc/camera/ashdr/ncf_pack_hi846.ncf
 vendor/etc/camera/ashdr/ncf_pack_imx616.ncf
 vendor/etc/camera/ashdr/ncf_pack_ov8856.ncf
