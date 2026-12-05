@@ -296,3 +296,9 @@ vendor/lib64/sensors.ssc.so|864c8fa187fea8b0c3f85d4e5993e1fdabb8d17f|c5eb899d112
 odm/firmware/tp/20813/FW_FT3518_SAMSUNG.img
 odm/firmware/tp/20813/FW_FT3518_SAMSUNG_FAE.img
 odm/firmware/tp/20813/LIMIT_FT3518_SAMSUNG.img
+
+# WiFi
+odm/etc/wifi/bdwlan.bin
+odm/etc/wifi/bdwlanu.bin
+odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+vendor/bin/cnss-daemon
